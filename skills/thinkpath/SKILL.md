@@ -1,6 +1,6 @@
 ---
 name: thinkpath
-description: Applies Thinkpath when explicitly invoked: a reasoning protocol that finds the load-bearing constraint, tests it against concrete signals, and turns it into a decision, explanation, strategy, or next move. Use for ambiguous problems, trade-offs, reframing, architecture, strategy, structured writing, or cases where the first framing may distort the answer.
+description: "Applies Thinkpath when explicitly invoked: a reasoning protocol that finds the load-bearing constraint, tests it against concrete signals, and turns it into a decision, explanation, strategy, or next move. Use for ambiguous problems, trade-offs, reframing, architecture, strategy, structured writing, or cases where the first framing may distort the answer."
 disable-model-invocation: true
 ---
 
